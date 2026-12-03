@@ -17,7 +17,7 @@ const projects = [
     description:
       "A blogging platform with user authentication, blog creation, editing, search and tag filtering.",
     tech: ["React", "Node.js", "MongoDB", "JWT"],
-    image: "/hashnode.png",
+    image: "/hashnodeclone.png",
     github: "https://github.com/abhisinghgniot2005-spec/hashnode-clone",
     demo:"https://hashnode-clone-1ftm.vercel.app",
   },
