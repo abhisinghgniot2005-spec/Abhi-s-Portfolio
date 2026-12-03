@@ -19,7 +19,7 @@ const projects = [
     tech: ["React", "Node.js", "MongoDB", "JWT"],
     image: "/hashnode.png",
     github: "https://github.com/abhisinghgniot2005-spec/hashnode-clone",
-    demo: "",
+    demo:"https://hashnode-clone-1ftm.vercel.app",
   },
 ];
 
