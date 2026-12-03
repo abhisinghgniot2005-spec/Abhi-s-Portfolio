@@ -128,7 +128,7 @@ function App() {
           <div className="profile-circle">
             <img
               src="/profile.png"
-              alt="Abhishek Rajput"
+              alt="Abhishek Singh "
             />
           </div>
 
@@ -180,7 +180,7 @@ function App() {
           <div className="about-info">
             <div>
               <span>Name</span>
-              <strong>Abhishek Rajput</strong>
+              <strong>Abhishek Singh </strong>
             </div>
 
             <div>
@@ -424,7 +424,7 @@ function App() {
       {/* Footer */}
       <footer className="footer">
         <p>
-          © 2026 Abhishek Rajput. All rights reserved.
+          © 2026 Abhishek Singh. All rights reserved.
         </p>
 
         <a href="#home">
