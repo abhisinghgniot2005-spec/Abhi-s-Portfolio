@@ -38,7 +38,7 @@ function App() {
       {/* Navbar */}
       <nav className="navbar">
         <a href="#home" className="logo">
-          Abhishek<span>.</span>
+          Abhishek<span>singh</span>
         </a>
 
         <div className="nav-links">
@@ -65,7 +65,7 @@ function App() {
           <h1>
             Abhishek
             <br />
-            <span>Rajput</span>
+            <span>Singh</span>
           </h1>
 
           <h2>
