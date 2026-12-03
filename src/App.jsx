@@ -119,7 +119,7 @@ function App() {
               <a href="https://github.com/abhisinghgniot2005-spec" target="_blank" rel="noreferrer">
                 GitHub ↗
               </a>
-              <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
+              <a href="https://www.linkedin.com/in/abhishek-singh-1035b6231?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noreferrer">
                 LinkedIn ↗
               </a>
             </div>
